@@ -39,3 +39,4 @@
 | 2026-11-27 | Kuşlar elektrik telinde neden çarpılmaz? | videolar/2026-11-27-kuslar-neden-carpilmaz.mp4 | Instagram |
 | 2026-11-28 | Bardaktaki kaşık neden kırık görünür? | videolar/2026-11-28-kasik-neden-kirik-gorunur.mp4 | Instagram |
 | 2026-11-28 | Kurşun kalem neden yazar? | videolar/2026-11-28-kursun-kalem-neden-yazar.mp4 | Instagram |
+| 2026-11-29 | Termos sıcağı nasıl korur? | videolar/2026-11-29-termos-nasil-sicak-tutar.mp4 | Instagram |
