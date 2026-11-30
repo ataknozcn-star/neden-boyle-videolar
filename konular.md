@@ -41,3 +41,4 @@
 | 2026-11-28 | Kurşun kalem neden yazar? | videolar/2026-11-28-kursun-kalem-neden-yazar.mp4 | Instagram |
 | 2026-11-29 | Termos sıcağı nasıl korur? | videolar/2026-11-29-termos-nasil-sicak-tutar.mp4 | Instagram |
 | 2026-11-29 | Kar tanesi neden altıgen? | videolar/2026-11-29-kar-tanesi-neden-altigen.mp4 | Instagram |
+| 2026-11-30 | Demir neden paslanır? | videolar/2026-11-30-demir-neden-paslanir.mp4 | Instagram |
